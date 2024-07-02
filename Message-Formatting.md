@@ -28,5 +28,5 @@ Token values:
 Legend: `format` -> formatted message
 
 - `You've found something! ({c}/{t})` -> You've found something! (6/29)
-- `You've found something! ({c}/{t}, {p})` -> You've found something! (6/29, 20.7%)
+- `You've found something! ({c}/{t}, {e})` -> You've found something! (6/29, 20.7%)
 - `Congratulations {p}, you've found all {d}!` -> Congratulations Bob123, you've found all Koroks!
