@@ -7,7 +7,7 @@ Several properties of a collection support custom messages to be sent to players
 - `{n}`: Internal collection name
 - `{c}`: Number of objects the player has found from the collection
 - `{t}`: Total number of objects from the collection
-- `{p}`: The percentage of objects found from the collection
+- `{e}`: The percentage of objects found from the collection
 
 Any instance of these tokens will be replaced with the corresponding value.
 
